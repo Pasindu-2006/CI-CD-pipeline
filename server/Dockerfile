@@ -8,6 +8,8 @@ RUN npm ci --omit=dev
 
 COPY src ./src
 
+RUN apk upgrade --no-cache && rm -rf /usr/local/lib/node_modules/npm
+
 USER node
 EXPOSE 5000
 
