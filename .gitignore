@@ -1,0 +1,20 @@
+# Dependencies & Builds
+node_modules/
+dist/
+build/
+
+# Secrets & Environment
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+
+# Logs & Test Reports (CI/CD)
+*.log
+coverage/
+test-results/
+
+# OS
+.DS_Store
+Thumbs.db
